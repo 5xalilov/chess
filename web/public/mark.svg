@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>ShohmatBot</title>
+  <g fill="currentColor">
+    <circle cx="32" cy="17.5" r="8"/>
+    <rect x="23.5" y="25.5" width="17" height="4" rx="2"/>
+    <path d="M26.6 29.5h10.8c0 5.2 2 10.9 6.7 16H19.9c4.7-5.1 6.7-10.8 6.7-16Z"/>
+    <rect x="16.5" y="45.5" width="31" height="7" rx="3"/>
+  </g>
+</svg>

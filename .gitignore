@@ -1,0 +1,11 @@
+node_modules/
+dist/
+web/public/engine/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+.env
+test-results/
+playwright-report/
+server/data/

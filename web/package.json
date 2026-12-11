@@ -1,0 +1,26 @@
+{
+  "name": "@shohmat/web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "prebuild": "node ../scripts/copy-engine.mjs",
+    "predev": "node ../scripts/copy-engine.mjs",
+    "e2e": "playwright test --trace off"
+  },
+  "dependencies": {
+    "chess.js": "^1.4.0",
+    "preact": "^11.3.0",
+    "stockfish": "^19.0.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@preact/preset-vite": "^2.10.6",
+    "vite": "^8.4.2"
+  }
+}

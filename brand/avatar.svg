@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>ShohmatBot</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8CC152"/>
+      <stop offset="1" stop-color="#4C8A2E"/>
+    </linearGradient>
+    <linearGradient id="pawn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#EEF3E6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.28" r="0.75">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sh" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#1F3D10" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <!-- iOS squircle -->
+  <path fill="url(#bg)" d="M0 0H1024V1024H0Z"/>
+  <path fill="url(#glow)" d="M0 0H1024V1024H0Z"/>
+  <!-- subtle board corner: two checker squares -->
+  <g opacity="0.13" fill="#FFFFFF">
+    <rect x="120" y="120" width="112" height="112" rx="24"/>
+    <rect x="792" y="792" width="112" height="112" rx="24"/>
+  </g>
+  <!-- the pawn -->
+  <g filter="url(#sh)" fill="url(#pawn)">
+    <circle cx="512" cy="318" r="112"/>
+    <rect x="392" y="430" width="240" height="56" rx="28"/>
+    <path d="M436 486 H588 C588 560 616 640 682 712 H342 C408 640 436 560 436 486 Z"/>
+    <rect x="300" y="712" width="424" height="96" rx="40"/>
+  </g>
+  <!-- bot visor on the pawn's head -->
+  <rect x="448" y="296" width="128" height="40" rx="20" fill="#4C8A2E"/>
+  <circle cx="486" cy="316" r="9" fill="#C8F09F"/>
+  <circle cx="538" cy="316" r="9" fill="#C8F09F"/>
+</svg>
